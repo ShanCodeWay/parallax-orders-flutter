@@ -5,6 +5,8 @@ import '../model/order_details_model.dart';
 import '../model/order_history_model.dart';
 import '../model/remark_model.dart';
 import '../repository/orders_repository.dart';
+import '../../../core/errors/app_exception.dart';
+
 
 class OrderDetailsViewModel extends ChangeNotifier {
   /// [initialTab] null opens the "View Order Details" page first;
@@ -35,19 +37,24 @@ class OrderDetailsViewModel extends ChangeNotifier {
     state = LoadState.loading;
     notifyListeners();
     try {
-      final results = await (
+      // Load the four sections in parallel. Future.wait on a list rethrows
+      // the original error, so friendly messages reach the UI.
+      final results = await Future.wait<Object?>([
         _repository.fetchOrderDetails(orderNumber),
         _repository.fetchOrderHistory(orderNumber),
         _repository.fetchInvoiceHistory(orderNumber),
         _repository.fetchRemarks(orderNumber),
-      ).wait;
-      details = results.$1;
-      orderHistory = results.$2;
-      invoiceHistory = results.$3;
-      remarks = results.$4;
+      ]);
+      details = results[0] as OrderDetailsModel;
+      orderHistory = results[1] as List<OrderHistoryModel>;
+      invoiceHistory = results[2] as List<InvoiceHistoryModel>;
+      remarks = results[3] as List<RemarkModel>;
       state = LoadState.success;
-    } catch (_) {
-      errorMessage = 'Could not load order details. Please try again.';
+    } catch (e) {
+      errorMessage = friendlyMessage(
+        e,
+        fallback: 'Could not load order details. Please try again.',
+      );
       state = LoadState.error;
     }
     notifyListeners();

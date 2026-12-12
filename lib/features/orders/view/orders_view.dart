@@ -1,19 +1,18 @@
 import 'package:flutter/material.dart';
 import 'package:provider/provider.dart';
+import '../../../core/router/app_router.dart';
 import '../../../core/theme/app_colors.dart';
 import '../../../core/theme/app_spacing.dart';
 import '../../../core/theme/app_text_styles.dart';
 import '../../../core/utils/load_state.dart';
 import '../../../shared/components/app_loader.dart';
-import '../../../shared/components/app_top_bar.dart';
+import '../../../shared/components/app_scaffold.dart';
 import '../../../shared/components/back_title_row.dart';
 import '../../../shared/components/error_view.dart';
 import '../../../shared/components/order_card.dart';
+import '../viewmodel/order_details_viewmodel.dart';
 import '../viewmodel/orders_viewmodel.dart';
 import 'order_details_view.dart';
-import '../viewmodel/orders_viewmodel.dart' show OrdersViewModel;
-import '../viewmodel/order_details_viewmodel.dart';
-
 
 class OrdersView extends StatelessWidget {
   const OrdersView({super.key, required this.title});
@@ -34,8 +33,10 @@ class OrdersView extends StatelessWidget {
   Widget build(BuildContext context) {
     final vm = context.watch<OrdersViewModel>();
 
-    return Scaffold(
-      appBar: const AppTopBar(title: 'My Orders'),
+    return AppScaffold(
+      title: 'My Orders',
+      current: AppDestination.myOrders,
+      isRootScreen: false,
       body: Padding(
         padding: const EdgeInsets.fromLTRB(
             AppSpacing.screenPadding, AppSpacing.sm, AppSpacing.screenPadding, 0),
@@ -83,17 +84,17 @@ class _Body extends StatelessWidget {
               padding: const EdgeInsets.only(top: AppSpacing.sm, bottom: AppSpacing.lg),
               itemCount: vm.orders.length,
               separatorBuilder: (_, __) => const SizedBox(height: AppSpacing.sm),
-itemBuilder: (context, i) => OrderCard(
-  order: vm.orders[i],
-  onTap: () => OrderDetailsView.show(context, vm.orders[i]),
-  onAction: (action) => OrderDetailsView.show(
-    context,
-    vm.orders[i],
-    initialTab: action == OrderAction.addRemark
-        ? OrderDetailsViewModel.remarksTab
-        : null,
-  ),
-),
+              itemBuilder: (context, i) => OrderCard(
+                order: vm.orders[i],
+                onTap: () => OrderDetailsView.show(context, vm.orders[i]),
+                onAction: (action) => OrderDetailsView.show(
+                  context,
+                  vm.orders[i],
+                  initialTab: action == OrderAction.addRemark
+                      ? OrderDetailsViewModel.remarksTab
+                      : null,
+                ),
+              ),
             ),
           ),
       };

@@ -7,3 +7,10 @@ class AppException implements Exception {
   @override
   String toString() => message;
 }
+
+/// Turns any error into text that is safe to show in the UI.
+String friendlyMessage(
+  Object error, {
+  String fallback = 'Something went wrong. Please try again.',
+}) =>
+    error is AppException ? error.message : fallback;
