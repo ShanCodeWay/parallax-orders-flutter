@@ -1,0 +1,560 @@
+﻿==========================================
+PARALLAX ORDERS - PROJECT ANALYSIS
+==========================================
+Generated: 2026-12-12 08:28:23
+Project: C:\ParallaxProjects\parallax_orders
+Total Files: 231
+Total Folders: 106
+
+========== FOLDER STRUCTURE ==========
+[DIR] android
+[DIR] assets
+[DIR] ios
+[DIR] lib
+[DIR] test
+[DIR] android\.gradle
+[DIR] android\app
+[DIR] android\gradle
+[DIR] android\.gradle\8.3
+[DIR] android\.gradle\8.8
+[DIR] android\.gradle\buildOutputCleanup
+[DIR] android\.gradle\kotlin
+[DIR] android\.gradle\noVersion
+[DIR] android\.gradle\vcs-1
+[DIR] android\.gradle\8.3\checksums
+[DIR] android\.gradle\8.3\dependencies-accessors
+[DIR] android\.gradle\8.3\executionHistory
+[DIR] android\.gradle\8.3\fileChanges
+[DIR] android\.gradle\8.3\fileHashes
+[DIR] android\.gradle\8.3\vcsMetadata
+[DIR] android\.gradle\8.8\checksums
+[DIR] android\.gradle\8.8\dependencies-accessors
+[DIR] android\.gradle\8.8\executionHistory
+[DIR] android\.gradle\8.8\expanded
+[DIR] android\.gradle\8.8\fileChanges
+[DIR] android\.gradle\8.8\fileHashes
+[DIR] android\.gradle\8.8\vcsMetadata
+[DIR] android\.gradle\kotlin\errors
+[DIR] android\.gradle\kotlin\sessions
+[DIR] android\app\src
+[DIR] android\app\src\debug
+[DIR] android\app\src\main
+[DIR] android\app\src\profile
+[DIR] android\app\src\main\java
+[DIR] android\app\src\main\kotlin
+[DIR] android\app\src\main\res
+[DIR] android\app\src\main\java\io
+[DIR] android\app\src\main\java\io\flutter
+[DIR] android\app\src\main\java\io\flutter\plugins
+[DIR] android\app\src\main\kotlin\lk
+[DIR] android\app\src\main\kotlin\lk\shancodeway
+[DIR] android\app\src\main\kotlin\lk\shancodeway\parallax_orders
+[DIR] android\app\src\main\res\drawable
+[DIR] android\app\src\main\res\drawable-v21
+[DIR] android\app\src\main\res\mipmap-anydpi-v26
+[DIR] android\app\src\main\res\mipmap-hdpi
+[DIR] android\app\src\main\res\mipmap-ldpi
+[DIR] android\app\src\main\res\mipmap-mdpi
+[DIR] android\app\src\main\res\mipmap-xhdpi
+[DIR] android\app\src\main\res\mipmap-xxhdpi
+[DIR] android\app\src\main\res\mipmap-xxxhdpi
+[DIR] android\app\src\main\res\values
+[DIR] android\app\src\main\res\values-night
+[DIR] android\gradle\wrapper
+[DIR] assets\icons
+[DIR] assets\images
+[DIR] ios\Flutter
+[DIR] ios\Runner
+[DIR] ios\Runner.xcodeproj
+[DIR] ios\Runner.xcworkspace
+[DIR] ios\RunnerTests
+[DIR] ios\Runner\Assets.xcassets
+[DIR] ios\Runner\Base.lproj
+[DIR] ios\Runner\Assets.xcassets\AppIcon.appiconset
+[DIR] ios\Runner\Assets.xcassets\LaunchImage.imageset
+[DIR] ios\Runner.xcodeproj\project.xcworkspace
+[DIR] ios\Runner.xcodeproj\xcshareddata
+[DIR] ios\Runner.xcodeproj\project.xcworkspace\xcshareddata
+[DIR] ios\Runner.xcodeproj\xcshareddata\xcschemes
+[DIR] ios\Runner.xcworkspace\xcshareddata
+[DIR] lib\core
+[DIR] lib\features
+[DIR] lib\shared
+[DIR] lib\core\constants
+[DIR] lib\core\errors
+[DIR] lib\core\network
+[DIR] lib\core\router
+[DIR] lib\core\services
+[DIR] lib\core\theme
+[DIR] lib\core\utils
+[DIR] lib\features\auth
+[DIR] lib\features\dashboard
+[DIR] lib\features\orders
+[DIR] lib\features\splash
+[DIR] lib\features\tracking
+[DIR] lib\features\auth\model
+[DIR] lib\features\auth\repository
+[DIR] lib\features\auth\view
+[DIR] lib\features\auth\viewmodel
+[DIR] lib\features\auth\view\components
+[DIR] lib\features\dashboard\model
+[DIR] lib\features\dashboard\repository
+[DIR] lib\features\dashboard\view
+[DIR] lib\features\dashboard\viewmodel
+[DIR] lib\features\dashboard\view\components
+[DIR] lib\features\orders\model
+[DIR] lib\features\orders\repository
+[DIR] lib\features\orders\view
+[DIR] lib\features\orders\viewmodel
+[DIR] lib\features\orders\view\components
+[DIR] lib\features\splash\view
+[DIR] lib\features\tracking\view
+[DIR] lib\features\tracking\viewmodel
+[DIR] lib\shared\components
+[DIR] test\auth
+[DIR] test\orders
+
+========== FILE INVENTORY ==========
+[FILE] .flutter-plugins | 3243 bytes
+[FILE] .flutter-plugins-dependencies | 10205 bytes
+[FILE] .gitignore | 734 bytes
+[FILE] .metadata | 1114 bytes
+[FILE] analysis_options.yaml | 1448 bytes
+[FILE] android\.gitignore | 260 bytes
+[FILE] android\.gradle\8.3\checksums\checksums.lock | 17 bytes
+[FILE] android\.gradle\8.3\checksums\md5-checksums.bin | 41597 bytes
+[FILE] android\.gradle\8.3\checksums\sha1-checksums.bin | 154565 bytes
+[FILE] android\.gradle\8.3\dependencies-accessors\dependencies-accessors.lock | 17 bytes
+[FILE] android\.gradle\8.3\dependencies-accessors\gc.properties | 0 bytes
+[FILE] android\.gradle\8.3\executionHistory\executionHistory.bin | 19470 bytes
+[FILE] android\.gradle\8.3\executionHistory\executionHistory.lock | 17 bytes
+[FILE] android\.gradle\8.3\fileChanges\last-build.bin | 1 bytes
+[FILE] android\.gradle\8.3\fileHashes\fileHashes.bin | 24697 bytes
+[FILE] android\.gradle\8.3\fileHashes\fileHashes.lock | 17 bytes
+[FILE] android\.gradle\8.3\fileHashes\resourceHashesCache.bin | 18565 bytes
+[FILE] android\.gradle\8.3\gc.properties | 0 bytes
+[FILE] android\.gradle\8.8\checksums\checksums.lock | 17 bytes
+[FILE] android\.gradle\8.8\checksums\md5-checksums.bin | 39747 bytes
+[FILE] android\.gradle\8.8\checksums\sha1-checksums.bin | 88961 bytes
+[FILE] android\.gradle\8.8\dependencies-accessors\gc.properties | 0 bytes
+[FILE] android\.gradle\8.8\executionHistory\executionHistory.bin | 3653475 bytes
+[FILE] android\.gradle\8.8\executionHistory\executionHistory.lock | 17 bytes
+[FILE] android\.gradle\8.8\fileChanges\last-build.bin | 1 bytes
+[FILE] android\.gradle\8.8\fileHashes\fileHashes.bin | 271019 bytes
+[FILE] android\.gradle\8.8\fileHashes\fileHashes.lock | 17 bytes
+[FILE] android\.gradle\8.8\fileHashes\resourceHashesCache.bin | 25501 bytes
+[FILE] android\.gradle\8.8\gc.properties | 0 bytes
+[FILE] android\.gradle\buildOutputCleanup\buildOutputCleanup.lock | 17 bytes
+[FILE] android\.gradle\buildOutputCleanup\cache.properties | 51 bytes
+[FILE] android\.gradle\buildOutputCleanup\outputFiles.bin | 73676 bytes
+[FILE] android\.gradle\file-system.probe | 8 bytes
+[FILE] android\.gradle\noVersion\buildLogic.lock | 17 bytes
+[FILE] android\.gradle\vcs-1\gc.properties | 0 bytes
+[FILE] android\app\build.gradle | 1386 bytes
+[FILE] android\app\src\debug\AndroidManifest.xml | 385 bytes
+[FILE] android\app\src\main\AndroidManifest.xml | 2248 bytes
+[FILE] android\app\src\main\java\io\flutter\plugins\GeneratedPluginRegistrant.java | 3106 bytes
+[FILE] android\app\src\main\kotlin\lk\shancodeway\parallax_orders\MainActivity.kt | 136 bytes
+[FILE] android\app\src\main\res\drawable\launch_background.xml | 446 bytes
+[FILE] android\app\src\main\res\drawable-v21\launch_background.xml | 450 bytes
+[FILE] android\app\src\main\res\ic_launcher-web.png | 168447 bytes
+[FILE] android\app\src\main\res\mipmap-anydpi-v26\ic_launcher.xml | 222 bytes
+[FILE] android\app\src\main\res\mipmap-anydpi-v26\ic_launcher_round.xml | 222 bytes
+[FILE] android\app\src\main\res\mipmap-hdpi\ic_launcher.png | 6148 bytes
+[FILE] android\app\src\main\res\mipmap-hdpi\ic_launcher_foreground.png | 16475 bytes
+[FILE] android\app\src\main\res\mipmap-hdpi\ic_launcher_round.png | 8272 bytes
+[FILE] android\app\src\main\res\mipmap-ldpi\ic_launcher.png | 2103 bytes
+[FILE] android\app\src\main\res\mipmap-ldpi\ic_launcher_round.png | 2739 bytes
+[FILE] android\app\src\main\res\mipmap-mdpi\ic_launcher.png | 3187 bytes
+[FILE] android\app\src\main\res\mipmap-mdpi\ic_launcher_foreground.png | 8406 bytes
+[FILE] android\app\src\main\res\mipmap-mdpi\ic_launcher_round.png | 4226 bytes
+[FILE] android\app\src\main\res\mipmap-xhdpi\ic_launcher.png | 9629 bytes
+[FILE] android\app\src\main\res\mipmap-xhdpi\ic_launcher_foreground.png | 26738 bytes
+[FILE] android\app\src\main\res\mipmap-xhdpi\ic_launcher_round.png | 13176 bytes
+[FILE] android\app\src\main\res\mipmap-xxhdpi\ic_launcher.png | 18757 bytes
+[FILE] android\app\src\main\res\mipmap-xxhdpi\ic_launcher_foreground.png | 54640 bytes
+[FILE] android\app\src\main\res\mipmap-xxhdpi\ic_launcher_round.png | 26224 bytes
+[FILE] android\app\src\main\res\mipmap-xxxhdpi\ic_launcher.png | 29654 bytes
+[FILE] android\app\src\main\res\mipmap-xxxhdpi\ic_launcher_foreground.png | 88421 bytes
+[FILE] android\app\src\main\res\mipmap-xxxhdpi\ic_launcher_round.png | 41233 bytes
+[FILE] android\app\src\main\res\playstore-icon.png | 235472 bytes
+[FILE] android\app\src\main\res\values\ic_launcher_background.xml | 79 bytes
+[FILE] android\app\src\main\res\values\styles.xml | 1014 bytes
+[FILE] android\app\src\main\res\values-night\styles.xml | 1013 bytes
+[FILE] android\app\src\profile\AndroidManifest.xml | 385 bytes
+[FILE] android\build.gradle | 340 bytes
+[FILE] android\gradle.properties | 138 bytes
+[FILE] android\gradle\wrapper\gradle-wrapper.jar | 53636 bytes
+[FILE] android\gradle\wrapper\gradle-wrapper.properties | 205 bytes
+[FILE] android\gradlew | 4971 bytes
+[FILE] android\gradlew.bat | 2404 bytes
+[FILE] android\local.properties | 160 bytes
+[FILE] android\parallax_orders_android.iml | 1630 bytes
+[FILE] android\settings.gradle | 752 bytes
+[FILE] assets\icons\.gitkeep | 0 bytes
+[FILE] assets\icons\admin_avatar.svg | 3494 bytes
+[FILE] assets\icons\approved_invoice.svg | 3741 bytes
+[FILE] assets\icons\delivery_charge.svg | 1972 bytes
+[FILE] assets\icons\invoice_value.svg | 4637 bytes
+[FILE] assets\icons\orders_count.svg | 1788 bytes
+[FILE] assets\icons\orders_received.svg | 3321 bytes
+[FILE] assets\icons\paid_invoice.svg | 5249 bytes
+[FILE] assets\icons\pending_invoice.svg | 3737 bytes
+[FILE] assets\icons\status.svg | 3013 bytes
+[FILE] assets\icons\user_photo.svg | 106114 bytes
+[FILE] assets\images\.gitkeep | 0 bytes
+[FILE] assets\images\login_illustration.svg | 63679 bytes
+[FILE] assets\images\logo.png | 238430 bytes
+[FILE] assets\images\logo_light.png | 289231 bytes
+[FILE] ios\.gitignore | 603 bytes
+[FILE] ios\Flutter\AppFrameworkInfo.plist | 800 bytes
+[FILE] ios\Flutter\Debug.xcconfig | 31 bytes
+[FILE] ios\Flutter\flutter_export_environment.sh | 528 bytes
+[FILE] ios\Flutter\Generated.xcconfig | 498 bytes
+[FILE] ios\Flutter\Release.xcconfig | 31 bytes
+[FILE] ios\Runner.xcodeproj\project.pbxproj | 24324 bytes
+[FILE] ios\Runner.xcodeproj\project.xcworkspace\contents.xcworkspacedata | 142 bytes
+[FILE] ios\Runner.xcodeproj\project.xcworkspace\xcshareddata\IDEWorkspaceChecks.plist | 246 bytes
+[FILE] ios\Runner.xcodeproj\project.xcworkspace\xcshareddata\WorkspaceSettings.xcsettings | 234 bytes
+[FILE] ios\Runner.xcodeproj\xcshareddata\xcschemes\Runner.xcscheme | 3745 bytes
+[FILE] ios\Runner.xcworkspace\contents.xcworkspacedata | 159 bytes
+[FILE] ios\Runner.xcworkspace\xcshareddata\IDEWorkspaceChecks.plist | 246 bytes
+[FILE] ios\Runner.xcworkspace\xcshareddata\WorkspaceSettings.xcsettings | 234 bytes
+[FILE] ios\Runner\AppDelegate.swift | 404 bytes
+[FILE] ios\Runner\Assets.xcassets\AppIcon.appiconset\Contents.json | 2641 bytes
+[FILE] ios\Runner\Assets.xcassets\AppIcon.appiconset\Icon-App-1024x1024@1x.png | 10932 bytes
+[FILE] ios\Runner\Assets.xcassets\AppIcon.appiconset\Icon-App-20x20@1x.png | 295 bytes
+[FILE] ios\Runner\Assets.xcassets\AppIcon.appiconset\Icon-App-20x20@2x.png | 406 bytes
+[FILE] ios\Runner\Assets.xcassets\AppIcon.appiconset\Icon-App-20x20@3x.png | 450 bytes
+[FILE] ios\Runner\Assets.xcassets\AppIcon.appiconset\Icon-App-29x29@1x.png | 282 bytes
+[FILE] ios\Runner\Assets.xcassets\AppIcon.appiconset\Icon-App-29x29@2x.png | 462 bytes
+[FILE] ios\Runner\Assets.xcassets\AppIcon.appiconset\Icon-App-29x29@3x.png | 704 bytes
+[FILE] ios\Runner\Assets.xcassets\AppIcon.appiconset\Icon-App-40x40@1x.png | 406 bytes
+[FILE] ios\Runner\Assets.xcassets\AppIcon.appiconset\Icon-App-40x40@2x.png | 586 bytes
+[FILE] ios\Runner\Assets.xcassets\AppIcon.appiconset\Icon-App-40x40@3x.png | 862 bytes
+[FILE] ios\Runner\Assets.xcassets\AppIcon.appiconset\Icon-App-60x60@2x.png | 862 bytes
+[FILE] ios\Runner\Assets.xcassets\AppIcon.appiconset\Icon-App-60x60@3x.png | 1674 bytes
+[FILE] ios\Runner\Assets.xcassets\AppIcon.appiconset\Icon-App-76x76@1x.png | 762 bytes
+[FILE] ios\Runner\Assets.xcassets\AppIcon.appiconset\Icon-App-76x76@2x.png | 1226 bytes
+[FILE] ios\Runner\Assets.xcassets\AppIcon.appiconset\Icon-App-83.5x83.5@2x.png | 1418 bytes
+[FILE] ios\Runner\Assets.xcassets\LaunchImage.imageset\Contents.json | 414 bytes
+[FILE] ios\Runner\Assets.xcassets\LaunchImage.imageset\LaunchImage.png | 68 bytes
+[FILE] ios\Runner\Assets.xcassets\LaunchImage.imageset\LaunchImage@2x.png | 68 bytes
+[FILE] ios\Runner\Assets.xcassets\LaunchImage.imageset\LaunchImage@3x.png | 68 bytes
+[FILE] ios\Runner\Assets.xcassets\LaunchImage.imageset\README.md | 340 bytes
+[FILE] ios\Runner\Base.lproj\LaunchScreen.storyboard | 2414 bytes
+[FILE] ios\Runner\Base.lproj\Main.storyboard | 1631 bytes
+[FILE] ios\Runner\GeneratedPluginRegistrant.h | 378 bytes
+[FILE] ios\Runner\GeneratedPluginRegistrant.m | 2451 bytes
+[FILE] ios\Runner\Info.plist | 1706 bytes
+[FILE] ios\Runner\Runner-Bridging-Header.h | 39 bytes
+[FILE] ios\RunnerTests\RunnerTests.swift | 297 bytes
+[FILE] lib\app.dart | 0 bytes
+[FILE] lib\core\constants\api_constants.dart | 0 bytes
+[FILE] lib\core\constants\asset_paths.dart | 885 bytes
+[FILE] lib\core\errors\app_exception.dart | 219 bytes
+[FILE] lib\core\network\api_client.dart | 0 bytes
+[FILE] lib\core\router\app_router.dart | 0 bytes
+[FILE] lib\core\services\excel_service.dart | 1035 bytes
+[FILE] lib\core\services\notification_service.dart | 0 bytes
+[FILE] lib\core\theme\app_colors.dart | 2354 bytes
+[FILE] lib\core\theme\app_spacing.dart | 861 bytes
+[FILE] lib\core\theme\app_text_styles.dart | 2466 bytes
+[FILE] lib\core\theme\app_theme.dart | 1040 bytes
+[FILE] lib\core\utils\load_state.dart | 42 bytes
+[FILE] lib\core\utils\number_formatter.dart | 378 bytes
+[FILE] lib\core\utils\status_style.dart | 907 bytes
+[FILE] lib\core\utils\validators.dart | 554 bytes
+[FILE] lib\features\auth\model\user_model.dart | 359 bytes
+[FILE] lib\features\auth\repository\auth_repository.dart | 1751 bytes
+[FILE] lib\features\auth\view\components\forgot_password_dialog.dart | 3635 bytes
+[FILE] lib\features\auth\view\login_view.dart | 4157 bytes
+[FILE] lib\features\auth\viewmodel\forgot_password_viewmodel.dart | 901 bytes
+[FILE] lib\features\auth\viewmodel\login_viewmodel.dart | 1379 bytes
+[FILE] lib\features\dashboard\model\stats_model.dart | 925 bytes
+[FILE] lib\features\dashboard\model\status_stat_model.dart | 616 bytes
+[FILE] lib\features\dashboard\repository\dashboard_repository.dart | 514 bytes
+[FILE] lib\features\dashboard\repository\status_repository.dart | 1070 bytes
+[FILE] lib\features\dashboard\view\components\finance_stats_section.dart | 1394 bytes
+[FILE] lib\features\dashboard\view\components\orders_stats_section.dart | 1032 bytes
+[FILE] lib\features\dashboard\view\components\status_stats_section.dart | 1389 bytes
+[FILE] lib\features\dashboard\view\components\status_tile.dart | 3673 bytes
+[FILE] lib\features\dashboard\view\dashboard_view.dart | 2090 bytes
+[FILE] lib\features\dashboard\view\status_statistics_view.dart | 1879 bytes
+[FILE] lib\features\dashboard\viewmodel\dashboard_viewmodel.dart | 747 bytes
+[FILE] lib\features\dashboard\viewmodel\status_statistics_viewmodel.dart | 1331 bytes
+[FILE] lib\features\orders\model\invoice_history_model.dart | 583 bytes
+[FILE] lib\features\orders\model\order_details_model.dart | 2293 bytes
+[FILE] lib\features\orders\model\order_history_model.dart | 613 bytes
+[FILE] lib\features\orders\model\order_model.dart | 329 bytes
+[FILE] lib\features\orders\model\order_status_count.dart | 444 bytes
+[FILE] lib\features\orders\model\remark_model.dart | 799 bytes
+[FILE] lib\features\orders\repository\orders_repository.dart | 5204 bytes
+[FILE] lib\features\orders\view\components\add_remark_sheet.dart | 2432 bytes
+[FILE] lib\features\orders\view\components\invoice_history_list.dart | 1288 bytes
+[FILE] lib\features\orders\view\components\order_history_list.dart | 1487 bytes
+[FILE] lib\features\orders\view\components\order_info_page.dart | 2258 bytes
+[FILE] lib\features\orders\view\components\order_number_chip.dart | 771 bytes
+[FILE] lib\features\orders\view\components\order_summary_tile.dart | 1436 bytes
+[FILE] lib\features\orders\view\components\remarks_list.dart | 1662 bytes
+[FILE] lib\features\orders\view\my_orders_view.dart | 2877 bytes
+[FILE] lib\features\orders\view\order_details_view.dart | 3308 bytes
+[FILE] lib\features\orders\view\orders_view.dart | 3520 bytes
+[FILE] lib\features\orders\viewmodel\my_orders_viewmodel.dart | 764 bytes
+[FILE] lib\features\orders\viewmodel\order_details_viewmodel.dart | 2559 bytes
+[FILE] lib\features\orders\viewmodel\orders_viewmodel.dart | 1572 bytes
+[FILE] lib\features\splash\view\splash_view.dart | 2206 bytes
+[FILE] lib\features\tracking\view\tracking_view.dart | 0 bytes
+[FILE] lib\features\tracking\viewmodel\tracking_viewmodel.dart | 0 bytes
+[FILE] lib\main.dart | 1727 bytes
+[FILE] lib\shared\components\app_asset_icon.dart | 2910 bytes
+[FILE] lib\shared\components\app_button.dart | 1786 bytes
+[FILE] lib\shared\components\app_card.dart | 924 bytes
+[FILE] lib\shared\components\app_checkbox_row.dart | 1300 bytes
+[FILE] lib\shared\components\app_dialog_card.dart | 1139 bytes
+[FILE] lib\shared\components\app_dropdown.dart | 0 bytes
+[FILE] lib\shared\components\app_loader.dart | 339 bytes
+[FILE] lib\shared\components\app_logo.dart | 965 bytes
+[FILE] lib\shared\components\app_text_field.dart | 1359 bytes
+[FILE] lib\shared\components\app_text_link.dart | 436 bytes
+[FILE] lib\shared\components\app_top_bar.dart | 1236 bytes
+[FILE] lib\shared\components\app_underline_field.dart | 3145 bytes
+[FILE] lib\shared\components\back_title_row.dart | 945 bytes
+[FILE] lib\shared\components\error_view.dart | 829 bytes
+[FILE] lib\shared\components\info_block.dart | 800 bytes
+[FILE] lib\shared\components\label_value_row.dart | 917 bytes
+[FILE] lib\shared\components\mini_stat_card.dart | 1361 bytes
+[FILE] lib\shared\components\order_card.dart | 1553 bytes
+[FILE] lib\shared\components\powered_by_footer.dart | 330 bytes
+[FILE] lib\shared\components\scroll_hint_button.dart | 587 bytes
+[FILE] lib\shared\components\section_card.dart | 675 bytes
+[FILE] lib\shared\components\see_more_button.dart | 686 bytes
+[FILE] lib\shared\components\stat_card.dart | 0 bytes
+[FILE] lib\shared\components\stat_grid.dart | 904 bytes
+[FILE] lib\shared\components\stat_item.dart | 1043 bytes
+[FILE] lib\shared\components\stat_summary_card.dart | 1355 bytes
+[FILE] lib\shared\components\status_badge.dart | 634 bytes
+[FILE] lib\shared\components\status_chip.dart | 1048 bytes
+[FILE] lib\shared\components\tag_chip.dart | 605 bytes
+[FILE] lib\shared\components\timeline_tile.dart | 1348 bytes
+[FILE] lib\shared\components\underline_tabs.dart | 1533 bytes
+[FILE] lib\shared\components\user_avatar_row.dart | 1552 bytes
+[FILE] parallax_orders.iml | 859 bytes
+[FILE] pubspec.lock | 24774 bytes
+[FILE] pubspec.yaml | 822 bytes
+[FILE] README.md | 3467 bytes
+[FILE] test\auth\login_viewmodel_test.dart | 853 bytes
+[FILE] test\orders\orders_viewmodel_test.dart | 0 bytes
+[FILE] test\widget_test.dart | 1096 bytes
+
+========== FILE TYPES ==========
+.dart: 93 files
+.png: 39 files
+.bin: 13 files
+.svg: 11 files
+.xml: 10 files
+.lock: 10 files
+.properties: 9 files
+.plist: 4 files
+.gitignore: 3 files
+.xcconfig: 3 files
+.gradle: 3 files
+.h: 2 files
+.gitkeep: 2 files
+.json: 2 files
+.storyboard: 2 files
+.md: 2 files
+.iml: 2 files
+.yaml: 2 files
+.xcworkspacedata: 2 files
+.xcsettings: 2 files
+.swift: 2 files
+.flutter-plugins: 1 files
+.pbxproj: 1 files
+.m: 1 files
+.xcscheme: 1 files
+: 1 files
+.bat: 1 files
+.flutter-plugins-dependencies: 1 files
+.metadata: 1 files
+.probe: 1 files
+.jar: 1 files
+.sh: 1 files
+.java: 1 files
+.kt: 1 files
+
+========== GIT STATUS ==========
+## master...origin/master
+ M android/app/build.gradle
+ M android/app/src/main/res/mipmap-hdpi/ic_launcher.png
+ M android/app/src/main/res/mipmap-mdpi/ic_launcher.png
+ M android/app/src/main/res/mipmap-xhdpi/ic_launcher.png
+ M android/app/src/main/res/mipmap-xxhdpi/ic_launcher.png
+ M android/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png
+ M android/gradle/wrapper/gradle-wrapper.properties
+ M lib/core/constants/asset_paths.dart
+ M lib/core/errors/app_exception.dart
+ M lib/core/services/excel_service.dart
+ M lib/core/theme/app_colors.dart
+ M lib/core/theme/app_spacing.dart
+ M lib/core/theme/app_text_styles.dart
+ M lib/core/utils/validators.dart
+ M lib/features/auth/model/user_model.dart
+ M lib/features/auth/repository/auth_repository.dart
+ M lib/features/auth/view/login_view.dart
+ M lib/features/auth/viewmodel/login_viewmodel.dart
+ M lib/features/dashboard/model/stats_model.dart
+ M lib/features/dashboard/repository/dashboard_repository.dart
+ M lib/features/dashboard/view/dashboard_view.dart
+ M lib/features/dashboard/viewmodel/dashboard_viewmodel.dart
+ M lib/features/orders/model/order_model.dart
+ M lib/features/orders/model/remark_model.dart
+ M lib/features/orders/repository/orders_repository.dart
+ M lib/features/orders/view/order_details_view.dart
+ M lib/features/orders/view/orders_view.dart
+ M lib/features/orders/viewmodel/orders_viewmodel.dart
+ M lib/features/splash/view/splash_view.dart
+ M lib/main.dart
+ M lib/shared/components/app_button.dart
+ M lib/shared/components/app_loader.dart
+ M lib/shared/components/app_text_field.dart
+ M lib/shared/components/error_view.dart
+ M lib/shared/components/order_card.dart
+ M lib/shared/components/status_chip.dart
+ M pubspec.lock
+ M pubspec.yaml
+ M test/auth/login_viewmodel_test.dart
+?? android/app/src/main/res/ic_launcher-web.png
+?? android/app/src/main/res/mipmap-anydpi-v26/
+?? android/app/src/main/res/mipmap-hdpi/ic_launcher_foreground.png
+?? android/app/src/main/res/mipmap-hdpi/ic_launcher_round.png
+?? android/app/src/main/res/mipmap-ldpi/
+?? android/app/src/main/res/mipmap-mdpi/ic_launcher_foreground.png
+?? android/app/src/main/res/mipmap-mdpi/ic_launcher_round.png
+?? android/app/src/main/res/mipmap-xhdpi/ic_launcher_foreground.png
+?? android/app/src/main/res/mipmap-xhdpi/ic_launcher_round.png
+?? android/app/src/main/res/mipmap-xxhdpi/ic_launcher_foreground.png
+?? android/app/src/main/res/mipmap-xxhdpi/ic_launcher_round.png
+?? android/app/src/main/res/mipmap-xxxhdpi/ic_launcher_foreground.png
+?? android/app/src/main/res/mipmap-xxxhdpi/ic_launcher_round.png
+?? android/app/src/main/res/playstore-icon.png
+?? android/app/src/main/res/values/ic_launcher_background.xml
+?? assets/icons/admin_avatar.svg
+?? assets/icons/approved_invoice.svg
+?? assets/icons/delivery_charge.svg
+?? assets/icons/invoice_value.svg
+?? assets/icons/orders_count.svg
+?? assets/icons/orders_received.svg
+?? assets/icons/paid_invoice.svg
+?? assets/icons/pending_invoice.svg
+?? assets/icons/status.svg
+?? assets/icons/user_photo.svg
+?? assets/images/login_illustration.svg
+?? assets/images/logo.png
+?? assets/images/logo_light.png
+?? lib/core/utils/load_state.dart
+?? lib/core/utils/number_formatter.dart
+?? lib/core/utils/status_style.dart
+?? lib/features/auth/view/components/
+?? lib/features/auth/viewmodel/forgot_password_viewmodel.dart
+?? lib/features/dashboard/model/status_stat_model.dart
+?? lib/features/dashboard/repository/status_repository.dart
+?? lib/features/dashboard/view/components/
+?? lib/features/dashboard/view/status_statistics_view.dart
+?? lib/features/dashboard/viewmodel/status_statistics_viewmodel.dart
+?? lib/features/orders/model/invoice_history_model.dart
+?? lib/features/orders/model/order_details_model.dart
+?? lib/features/orders/model/order_history_model.dart
+?? lib/features/orders/model/order_status_count.dart
+?? lib/features/orders/view/components/
+?? lib/features/orders/view/my_orders_view.dart
+?? lib/features/orders/viewmodel/my_orders_viewmodel.dart
+?? lib/features/orders/viewmodel/order_details_viewmodel.dart
+?? lib/shared/components/app_asset_icon.dart
+?? lib/shared/components/app_card.dart
+?? lib/shared/components/app_checkbox_row.dart
+?? lib/shared/components/app_dialog_card.dart
+?? lib/shared/components/app_logo.dart
+?? lib/shared/components/app_text_link.dart
+?? lib/shared/components/app_top_bar.dart
+?? lib/shared/components/app_underline_field.dart
+?? lib/shared/components/back_title_row.dart
+?? lib/shared/components/info_block.dart
+?? lib/shared/components/label_value_row.dart
+?? lib/shared/components/mini_stat_card.dart
+?? lib/shared/components/powered_by_footer.dart
+?? lib/shared/components/scroll_hint_button.dart
+?? lib/shared/components/section_card.dart
+?? lib/shared/components/see_more_button.dart
+?? lib/shared/components/stat_grid.dart
+?? lib/shared/components/stat_item.dart
+?? lib/shared/components/stat_summary_card.dart
+?? lib/shared/components/status_badge.dart
+?? lib/shared/components/tag_chip.dart
+?? lib/shared/components/timeline_tile.dart
+?? lib/shared/components/underline_tabs.dart
+?? lib/shared/components/user_avatar_row.dart
+
+
+========== GIT REMOTE ==========
+origin	https://github.com/ShanCodeWay/parallax-orders-flutter.git (fetch)
+origin	https://github.com/ShanCodeWay/parallax-orders-flutter.git (push)
+
+
+========== EXISTING COMMITS ==========
+bc9b1bd | 2026-12-12 08:24:56 +0530 | add project README documentation
+cbf4056 | 2026-12-11 21:57:12 +0530 | Initial project setup with theme and folder structure
+
+
+========== PUBSPEC.YAML ==========
+name: parallax_orders
+description: "A new Flutter project."
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.5.4
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  cupertino_icons: ^1.0.8
+  provider: ^6.1.6
+  go_router: ^15.1.2
+  dio: ^5.11.1
+  google_fonts: ^6.3.0
+  firebase_core: ^4.7.0
+  firebase_auth: ^6.4.0
+  cloud_firestore: ^6.3.0
+  firebase_messaging: ^16.2.0
+  flutter_local_notifications: ^19.5.0
+  google_maps_flutter: ^2.10.1
+  excel: ^4.0.6
+  path_provider: ^2.1.5
+  fl_chart: ^0.71.0
+  shimmer: ^3.0.0
+  intl: ^0.20.2
+  flutter_svg: ^2.1.0
+  shared_preferences: ^2.5.3
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+  flutter_lints: ^4.0.0
+  mocktail: ^1.0.5
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/images/
+    - assets/icons/
+
+
+========== TEST FILES ==========
+test\widget_test.dart
+test\auth\login_viewmodel_test.dart
+test\orders\orders_viewmodel_test.dart
