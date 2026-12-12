@@ -1,12 +1,13 @@
 import 'package:flutter/material.dart';
 import 'package:provider/provider.dart';
 import '../../../core/constants/asset_paths.dart';
+import '../../../core/router/app_router.dart';
 import '../../../core/services/excel_service.dart';
 import '../../../core/theme/app_spacing.dart';
 import '../../../core/utils/load_state.dart';
 import '../../../core/utils/number_formatter.dart';
 import '../../../shared/components/app_loader.dart';
-import '../../../shared/components/app_top_bar.dart';
+import '../../../shared/components/app_scaffold.dart';
 import '../../../shared/components/error_view.dart';
 import '../../../shared/components/stat_summary_card.dart';
 import '../model/order_status_count.dart';
@@ -46,8 +47,9 @@ class MyOrdersView extends StatelessWidget {
   Widget build(BuildContext context) {
     final vm = context.watch<MyOrdersViewModel>();
 
-    return Scaffold(
-      appBar: const AppTopBar(title: 'My Orders'),
+    return AppScaffold(
+      title: 'My Orders',
+      current: AppDestination.myOrders,
       body: switch (vm.state) {
         LoadState.loading => const AppLoader(),
         LoadState.error => ErrorView(

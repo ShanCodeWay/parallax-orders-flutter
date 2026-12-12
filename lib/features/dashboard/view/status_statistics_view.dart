@@ -1,9 +1,10 @@
 import 'package:flutter/material.dart';
 import 'package:provider/provider.dart';
+import '../../../core/router/app_router.dart';
 import '../../../core/theme/app_spacing.dart';
 import '../../../core/utils/load_state.dart';
 import '../../../shared/components/app_loader.dart';
-import '../../../shared/components/app_top_bar.dart';
+import '../../../shared/components/app_scaffold.dart';
 import '../../../shared/components/back_title_row.dart';
 import '../../../shared/components/error_view.dart';
 import '../../../shared/components/powered_by_footer.dart';
@@ -18,8 +19,9 @@ class StatusStatisticsView extends StatelessWidget {
   Widget build(BuildContext context) {
     final vm = context.watch<StatusStatisticsViewModel>();
 
-    return Scaffold(
-      appBar: const AppTopBar(title: 'Status Statistics'),
+    return AppScaffold(
+      current: AppDestination.dashboard,
+      isRootScreen: false,
       body: switch (vm.state) {
         LoadState.loading => const AppLoader(),
         LoadState.error => ErrorView(

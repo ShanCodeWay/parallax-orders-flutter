@@ -11,7 +11,7 @@ class AssetPaths {
   static const status = '$_icons/status.svg';
 static const adminAvatar = '$_icons/admin_avatar.svg';
   static const ordersReceived = '$_icons/orders_received.svg';
-  static const userPhoto = '$_icons/user_photo.png';
+  static const userPhoto = '$_icons/user_photo.svg';
 
   static const _images = 'assets/images';
 static const logo = '$_images/logo.png';

@@ -15,7 +15,7 @@ class AppDialogCard extends StatelessWidget {
             AppSpacing.md, AppSpacing.sm, AppSpacing.md, AppSpacing.md),
         decoration: BoxDecoration(
           color: AppColors.white,
-          borderRadius: BorderRadius.circular(AppSpacing.radiusLg),
+          borderRadius: BorderRadius.circular(AppSpacing.radiusCard),
         ),
         child: Column(
           children: [
