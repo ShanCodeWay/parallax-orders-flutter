@@ -40,6 +40,32 @@ class AppTextStyles {
   // Inter Medium 16 / 100% light blue
   static TextStyle get labelAccent => label.copyWith(color: AppColors.primaryLight);
 
+// Inter Medium 16 grey (stat labels)
+static TextStyle get statLabel =>
+    _inter(size: 16, weight: FontWeight.w500, height: 1.2, color: AppColors.grey);
+
+// Inter SemiBold 12 grey (footer)
+static TextStyle get footer =>
+    _inter(size: 12, weight: FontWeight.w600, height: 1.0, color: AppColors.grey);
+
+  // Inter SemiBold 14 grey (order number)
+static TextStyle get orderId =>
+    _inter(size: 14, weight: FontWeight.w600, height: 1.2, color: AppColors.grey);
+
+// Inter Medium 14 (status chip; color is set by StatusChip)
+static TextStyle get chip =>
+    _inter(size: 14, weight: FontWeight.w500, height: 1.2);
+
+    // Inter Medium 14 (tabs)
+static TextStyle get tab => _inter(size: 14, weight: FontWeight.w500, height: 1.2);
+
+// Inter Regular 14 (detail rows)
+static TextStyle get detail => _inter(size: 14, weight: FontWeight.w400, height: 1.3);
+
+ // Inter Medium 16 in the link color
+static TextStyle get link => label.copyWith(color: AppColors.link);
+
+
   // Inter Medium 18 / 100% grey
   static TextStyle get subtitle =>
       _inter(size: 18, weight: FontWeight.w500, height: 1.0, color: AppColors.grey);
