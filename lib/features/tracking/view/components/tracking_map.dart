@@ -79,7 +79,7 @@ class _TrackingMapState extends State<TrackingMap> {
                 _marker(t.current, Icons.local_shipping, AppColors.primary, 44),
               ],
             ),
-            RichAttributionWidget(
+            const RichAttributionWidget(
               attributions: [TextSourceAttribution('OpenStreetMap contributors')],
             ),
           ],

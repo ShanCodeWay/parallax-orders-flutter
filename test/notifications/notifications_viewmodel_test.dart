@@ -35,14 +35,14 @@ void main() {
 
   setUp(() {
     repo = MockNotificationsRepository();
-    stream = StreamController<List<AppNotification>>();
+    stream = StreamController<List<AppNotification>>.broadcast();
     when(() => repo.watch('u1')).thenAnswer((_) => stream.stream);
     vm = NotificationsViewModel(repo);
   });
 
   tearDown(() async {
     vm.dispose();
-    await stream.close();
+    unawaited(stream.close());
   });
 
   test('before login the list is empty and nothing is unread', () {

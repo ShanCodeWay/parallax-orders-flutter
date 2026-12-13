@@ -4,7 +4,6 @@ import 'package:excel/excel.dart';
 import 'package:path_provider/path_provider.dart';
 import 'package:share_plus/share_plus.dart';
 import '../errors/app_exception.dart';
-import 'package:share_plus/share_plus.dart';
 /// Builds, saves and shares .xlsx files.
 class ExcelService {
   static const mimeType =

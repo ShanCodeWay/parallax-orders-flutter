@@ -95,7 +95,7 @@ class _LoginViewState extends State<LoginView> {
                   Text.rich(
                     TextSpan(
                       style: AppTextStyles.heading.copyWith(letterSpacing: 0.4),
-                      children: [
+                      children: const [
                         TextSpan(
                           text: 'Parallax ',
                           style: TextStyle(color: AppColors.primaryDark),

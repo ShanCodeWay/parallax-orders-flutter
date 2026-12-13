@@ -24,7 +24,7 @@ class NotificationBell extends StatelessWidget {
         isLabelVisible: count > 0,
         backgroundColor: AppColors.statRed,
         label: Text(count > 99 ? '99+' : '$count'),
-        child: AppAssetIcon(path: AssetPaths.notification, size: 24),
+        child: const AppAssetIcon(path: AssetPaths.notification, size: 24),
       ),
     );
   }

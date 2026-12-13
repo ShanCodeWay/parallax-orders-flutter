@@ -1,8 +1,10 @@
 import 'package:flutter/foundation.dart';
+import '../../../core/errors/app_exception.dart';
 import '../../../core/utils/load_state.dart';
 import '../model/status_stat_model.dart';
 import '../repository/status_repository.dart';
 
+/// State of the Status Statistics screen.
 class StatusStatisticsViewModel extends ChangeNotifier {
   StatusStatisticsViewModel(this._repository);
 
@@ -26,8 +28,11 @@ class StatusStatisticsViewModel extends ChangeNotifier {
     try {
       statuses = await _repository.fetchStatuses();
       state = LoadState.success;
-    } catch (_) {
-      errorMessage = 'Could not load status statistics. Please try again.';
+    } catch (e) {
+      errorMessage = friendlyMessage(
+        e,
+        fallback: 'Could not load status statistics. Please try again.',
+      );
       state = LoadState.error;
     }
     notifyListeners();

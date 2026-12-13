@@ -150,7 +150,7 @@ class _DrawerHeader extends StatelessWidget {
                           style: AppTextStyles.title.copyWith(
                             letterSpacing: 0.3,
                           ),
-                          children: [
+                          children: const [
                             TextSpan(
                               text: 'Parallax ',
                               style: TextStyle(color: AppColors.primaryDark),
@@ -227,7 +227,7 @@ class _DrawerTile extends StatelessWidget {
       return Container(
         width: 6,
         height: 6,
-        decoration: BoxDecoration(
+        decoration: const BoxDecoration(
           color: AppColors.primary,
           shape: BoxShape.circle,
         ),

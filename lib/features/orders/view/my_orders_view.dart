@@ -16,7 +16,6 @@ import '../repository/orders_repository.dart';
 import '../viewmodel/my_orders_viewmodel.dart';
 import '../viewmodel/orders_viewmodel.dart';
 import 'orders_view.dart';
-import '../repository/export_repository.dart';
 
 
 class MyOrdersView extends StatelessWidget {

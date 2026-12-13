@@ -68,7 +68,7 @@ class OrdersView extends StatelessWidget {
                       child: CircularProgressIndicator(strokeWidth: 2),
                     )
                   : IconButton(
-                      icon: AppAssetIcon(path: AssetPaths.download, size: 24),
+                      icon: const AppAssetIcon(path: AssetPaths.download, size: 24),
                       onPressed: vm.orders.isEmpty ? null : () => _download(context, vm),
                     ),
             ),
