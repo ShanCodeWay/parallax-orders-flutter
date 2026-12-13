@@ -1,3 +1,5 @@
+<img src="App_ScreenShot/Logo.svg" alt="Parallax Orders logo" align="right" width="140" />
+
 # Parallax Orders
 
 A Flutter app for merchants to follow the shipping progress of their customer orders:
@@ -5,6 +7,8 @@ dashboard statistics, orders by status, remarks, Excel export, live order tracki
 and push notifications when an order changes status.
 
 Built for the Parallax Technologies **Mobile App Developer** selection test.
+
+<br clear="right" />
 
 | | |
 |---|---|
@@ -28,19 +32,19 @@ Use this account to log in (created for this assessment, it holds no real data):
 
 | Splash screen | Login | Dashboard |
 |---|---|---|
-| <img src="App_ScreenShot/Splash_Screen.jpeg" width="240" alt="Splash screen" /> | <img src="App_ScreenShot/Login_Screen.jpeg" width="240" alt="Login screen" /> | <img src="App_ScreenShot/Dashboard_Screen.jpeg" width="240" alt="Dashboard screen" /> |
+| <img src="App_ScreenShot/Splash_Screen.webp" width="240" alt="Splash screen" /> | <img src="App_ScreenShot/Login_Screen.webp" width="240" alt="Login screen" /> | <img src="App_ScreenShot/Dashboard_Screen.webp" width="240" alt="Dashboard screen" /> |
 
 | Status statistics | Order history | Order details |
 |---|---|---|
-| <img src="App_ScreenShot/Status_Static_Screen.jpeg" width="240" alt="Status statistics screen" /> | <img src="App_ScreenShot/Order_History_Screen.jpeg" width="240" alt="Order history screen" /> | <img src="App_ScreenShot/View_Order_Details_Screen.jpeg" width="240" alt="Order details screen" /> |
+| <img src="App_ScreenShot/Status_Static_Screen.webp" width="240" alt="Status statistics screen" /> | <img src="App_ScreenShot/Order_History_Screen.webp" width="240" alt="Order history screen" /> | <img src="App_ScreenShot/View_Order_Details_Screen.webp" width="240" alt="Order details screen" /> |
 
 | Remarks | Order tracking | Export view |
 |---|---|---|
-| <img src="App_ScreenShot/Remark_Screen.jpeg" width="240" alt="Remarks screen" /> | <img src="App_ScreenShot/Track_Screen.jpeg" width="240" alt="Order tracking screen" /> | <img src="App_ScreenShot/Export_View_Screen.jpeg" width="240" alt="Export view screen" /> |
+| <img src="App_ScreenShot/Remark_Screen.webp" width="240" alt="Remarks screen" /> | <img src="App_ScreenShot/Track_Screen.webp" width="240" alt="Order tracking screen" /> | <img src="App_ScreenShot/Export_View_Screen.webp" width="240" alt="Export view screen" /> |
 
 | Exported list | Notification screen | Push notification |
 |---|---|---|
-| <img src="App_ScreenShot/Exported_List_Screen.jpeg" width="240" alt="Exported list screen" /> | <img src="App_ScreenShot/Notification_Screen.jpeg" width="240" alt="Notification screen" /> | <img src="App_ScreenShot/Push_Notification.jpeg" width="240" alt="Push notification" /> |
+| <img src="App_ScreenShot/Exported_List_Screen.webp" width="240" alt="Exported list screen" /> | <img src="App_ScreenShot/Notification_Screen.webp" width="240" alt="Notification screen" /> | <img src="App_ScreenShot/Push_Notification.webp" width="240" alt="Push notification" /> |
 
 ## Features
 
@@ -391,3 +395,7 @@ parallax_orders/
 ## Contact
 
 Darshana Wijebahu: darshana.wijebahu@gmail.com
+
+---
+
+<img src="App_ScreenShot/Parralex.webp" width="100%" alt="Parallax Orders app mockup" />
