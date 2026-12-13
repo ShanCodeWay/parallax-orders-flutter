@@ -23,7 +23,7 @@ class MiniStatCard extends StatelessWidget {
             horizontal: AppSpacing.sm, vertical: AppSpacing.md),
         decoration: BoxDecoration(
           color: AppColors.surfaceTint,
-          borderRadius: BorderRadius.circular(AppSpacing.radiusCard),
+          borderRadius: BorderRadius.circular(AppSpacing.radiusCardnew),
         ),
         child: Column(
           children: [

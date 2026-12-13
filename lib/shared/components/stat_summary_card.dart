@@ -23,9 +23,10 @@ class StatSummaryCard extends StatelessWidget {
   Widget build(BuildContext context) => GestureDetector(
         onTap: onTap,
         behavior: HitTestBehavior.opaque,
-        child: AppCard(
-          padding: const EdgeInsets.all(AppSpacing.sm),
-          child: Column(
+       child: AppCard(
+  padding: const EdgeInsets.all(AppSpacing.sm),
+  borderRadius: AppSpacing.radiusCardnew,
+  child: Column(
             mainAxisAlignment: MainAxisAlignment.center,
             children: [
               AppAssetIcon(path: iconPath, size: 48),

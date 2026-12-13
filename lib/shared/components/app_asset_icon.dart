@@ -8,7 +8,7 @@ class AppAssetIcon extends StatefulWidget {
   const AppAssetIcon({
     super.key,
     required this.path,
-    this.size = 24,
+    this.size = 42,
     this.color,
   });
 
