@@ -2,7 +2,7 @@
 class ApiConstants {
   ApiConstants._();
 
-  /// Replace with your own mock server URL, with no trailing slash.
+
   static const String baseUrl = 'https://95251ec3-bf79-43c2-aaa0-75478441a73a.mock.pstmn.io';
 static bool get isConfigured => baseUrl.isNotEmpty;
   static const Duration connectTimeout = Duration(seconds: 15);

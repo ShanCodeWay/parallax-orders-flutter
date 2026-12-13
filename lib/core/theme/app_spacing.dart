@@ -10,7 +10,8 @@ class AppSpacing {
   static const double formPadding = 37;
   static const double screenPadding = 18;
 
-static const double radiusCard = 12;
+static const double radiusCard = 8;
+static const double radiusCardnew = 16;
   // Radius
   static const double radiusButton = 8;
 
