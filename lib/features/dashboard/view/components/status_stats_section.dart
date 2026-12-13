@@ -12,8 +12,10 @@ class StatusStatsSection extends StatelessWidget {
   final VoidCallback? onShowDetails;
 
   @override
-  Widget build(BuildContext context) => AppCard(
-        child: Row(
+ @override
+Widget build(BuildContext context) => AppCard(
+      borderRadius: AppSpacing.radiusCardnew,
+      child: Row(
           children: [
             const AppAssetIcon(path: AssetPaths.status),
             AppSpacing.gapMd,
