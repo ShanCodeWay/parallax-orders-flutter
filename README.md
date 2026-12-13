@@ -13,6 +13,7 @@ Built for the Parallax Technologies **Mobile App Developer** selection test.
 | **Flutter** | Flutter 3.24.4, Dart 3.5.4 |
 | **Pattern / state** | MVVM with Provider (`ChangeNotifier`) |
 | **Backend** | Postman mock server (dashboard numbers) + Firebase (Auth, Firestore, Cloud Messaging) |
+| **Figma Design** | [Assignment for App Candidate (Figma)](https://www.figma.com/design/geBwdFeOod9Z4zbS22Aqcf/Assignment-for-App-Candidate?node-id=240-3211&t=PYQ0ubroGti7wQIT-0) |
 | **Release APK** | Download `app-release.apk` from the **Releases** page of this repository |
 
 ## Test account
@@ -25,13 +26,21 @@ Use this account to log in (created for this assessment, it holds no real data):
 
 ## Screenshots
 
-| Login | Dashboard | Status statistics |
+| Splash screen | Login | Dashboard |
 |---|---|---|
-| ![Login](docs/screenshots/login.png) | ![Dashboard](docs/screenshots/dashboard.png) | ![Status statistics](docs/screenshots/status-statistics.png) |
+| <img src="App_ScreenShot/Splash_Screen.jpeg" width="240" alt="Splash screen" /> | <img src="App_ScreenShot/Login_Screen.jpeg" width="240" alt="Login screen" /> | <img src="App_ScreenShot/Dashboard_Screen.jpeg" width="240" alt="Dashboard screen" /> |
 
-| Orders | Order details | Order tracking |
+| Status statistics | Order history | Order details |
 |---|---|---|
-| ![Orders](docs/screenshots/orders.png) | ![Order details](docs/screenshots/order-details.png) | ![Tracking](docs/screenshots/tracking.png) |
+| <img src="App_ScreenShot/Status_Static_Screen.jpeg" width="240" alt="Status statistics screen" /> | <img src="App_ScreenShot/Order_History_Screen.jpeg" width="240" alt="Order history screen" /> | <img src="App_ScreenShot/View_Order_Details_Screen.jpeg" width="240" alt="Order details screen" /> |
+
+| Remarks | Order tracking | Export view |
+|---|---|---|
+| <img src="App_ScreenShot/Remark_Screen.jpeg" width="240" alt="Remarks screen" /> | <img src="App_ScreenShot/Track_Screen.jpeg" width="240" alt="Order tracking screen" /> | <img src="App_ScreenShot/Export_View_Screen.jpeg" width="240" alt="Export view screen" /> |
+
+| Exported list | Notification screen | Push notification |
+|---|---|---|
+| <img src="App_ScreenShot/Exported_List_Screen.jpeg" width="240" alt="Exported list screen" /> | <img src="App_ScreenShot/Notification_Screen.jpeg" width="240" alt="Notification screen" /> | <img src="App_ScreenShot/Push_Notification.jpeg" width="240" alt="Push notification" /> |
 
 ## Features
 
@@ -71,7 +80,7 @@ Requirements: Flutter (version above) and an Android emulator or phone. Push not
 Google Play services (an emulator image named "Google APIs" or "Google Play").
 
 ```bash
-git clone https://github.com/ShanCodeWay/parallax-orders-flutter.git
+git clone [https://github.com/ShanCodeWay/parallax-orders-flutter.git](https://github.com/ShanCodeWay/parallax-orders-flutter.git)
 cd parallax_orders
 flutter pub get
 flutter run
@@ -263,7 +272,7 @@ lib/
 
 ## Implementation approach
 
-1. Built the shared theme (colors, spacing, typography) from the Figma values first, then reusable components.
+1. Built the shared theme (colors, spacing, typography) from the [Figma](https://www.figma.com/design/geBwdFeOod9Z4zbS22Aqcf/Assignment-for-App-Candidate?node-id=240-3211&t=PYQ0ubroGti7wQIT-0) values first, then reusable components.
 2. Built each screen from the Figma designs, one feature at a time (View, ViewModel, Repository, Model).
 3. Served the dashboard numbers from a Postman mock server through a Dio client that converts every
    failure into a friendly message.
@@ -322,7 +331,7 @@ Repositories are mocked, so no network or Firebase is needed.
 - A Play Store release: the APK is signed with the debug key, which is fine for evaluation
 
 **Design notes.** Login, forgot password, dashboard, status statistics, My Orders, the orders list and
-order details follow the Figma. These were not in the Figma and are designed in the same style: the loading
+order details follow the [Figma](https://www.figma.com/design/geBwdFeOod9Z4zbS22Aqcf/Assignment-for-App-Candidate?node-id=240-3211&t=PYQ0ubroGti7wQIT-0). These were not in the Figma and are designed in the same style: the loading
 page, the tracking map (the brief gives freedom here), the Add Remark sheet, the drawer menu and the in-app
 notification banner.
 
@@ -363,6 +372,7 @@ notification banner.
 
 ```
 parallax_orders/
+├── App_ScreenShot/          app screenshots used in README
 ├── lib/
 │   ├── main.dart, firebase_options.dart
 │   ├── core/            constants, errors, network, router, services, theme, utils
