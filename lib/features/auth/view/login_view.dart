@@ -1,8 +1,10 @@
 import 'package:flutter/material.dart';
+import 'package:flutter/services.dart';
 import 'package:provider/provider.dart';
 import '../../../core/constants/asset_paths.dart';
 import '../../../core/theme/app_colors.dart';
 import '../../../core/theme/app_spacing.dart';
+import '../../../core/theme/app_text_styles.dart';
 import '../../../core/utils/validators.dart';
 import '../../../shared/components/app_asset_icon.dart';
 import '../../../shared/components/app_button.dart';
@@ -65,54 +67,101 @@ class _LoginViewState extends State<LoginView> {
   Widget build(BuildContext context) {
     final vm = context.watch<LoginViewModel>();
 
-    return Scaffold(
-      backgroundColor: AppColors.white,
-      body: SafeArea(
-        child: SingleChildScrollView(
-          padding: const EdgeInsets.symmetric(horizontal: AppSpacing.formPadding),
-          child: Form(
-            key: _formKey,
-            child: Column(
-              crossAxisAlignment: CrossAxisAlignment.stretch,
-              children: [
-                const SizedBox(height: 80),
-                const AppLogo(),
-                const SizedBox(height: 80),
-                AppUnderlineField(
-                  controller: _email,
-                  hint: 'Enter your email',
-                  prefixIcon: Icons.mail_outline,
-                  keyboardType: TextInputType.emailAddress,
-                  textInputAction: TextInputAction.next,
-                  validator: Validators.email,
-                ),
-                AppSpacing.gapLg,
-                AppUnderlineField(
-                  controller: _password,
-                  hint: 'Enter your password',
-                  prefixIcon: Icons.lock,
-                  isPassword: true,
-                  textInputAction: TextInputAction.done,
-                  validator: Validators.password,
-                  onSubmitted: (_) => _submit(),
-                ),
-                AppSpacing.gapMd,
-                AppCheckboxRow(
-                  label: 'Remember Me',
-                  value: vm.rememberMe,
-                  onChanged: vm.toggleRememberMe,
-                ),
-                AppSpacing.gapMd,
-                AppButton(label: 'Log In', onPressed: _submit, isLoading: vm.isLoading),
-                AppSpacing.gapSm,
-                AppTextLink(
-                  label: 'Forgot password?',
-                  onTap: () =>
-                      ForgotPasswordDialog.show(context, initialEmail: _email.text),
-                ),
-                AppSpacing.gapXl,
-                const AppAssetIcon(path: AssetPaths.loginIllustration, size: 300),
-              ],
+    return AnnotatedRegion<SystemUiOverlayStyle>(
+      value: const SystemUiOverlayStyle(
+        statusBarColor: Colors.transparent,
+        statusBarIconBrightness: Brightness.dark,
+        statusBarBrightness: Brightness.light,
+        systemStatusBarContrastEnforced: false,
+      ),
+      child: Scaffold(
+        backgroundColor: AppColors.white,
+        body: SafeArea(
+          child: SingleChildScrollView(
+            padding: const EdgeInsets.symmetric(
+              horizontal: AppSpacing.formPadding,
+              vertical: 24,
+            ),
+            child: Form(
+              key: _formKey,
+              child: Column(
+                crossAxisAlignment: CrossAxisAlignment.stretch,
+                children: [
+                  const SizedBox(height: 24),
+                  const Center(
+                    child: AppLogo(height: 110, light: false),
+                  ),
+                  const SizedBox(height: 16),
+                  Text.rich(
+                    TextSpan(
+                      style: AppTextStyles.heading.copyWith(letterSpacing: 0.4),
+                      children: [
+                        TextSpan(
+                          text: 'Parallax ',
+                          style: TextStyle(color: AppColors.primaryDark),
+                        ),
+                        TextSpan(
+                          text: 'Orders',
+                          style: TextStyle(color: AppColors.primaryLight),
+                        ),
+                      ],
+                    ),
+                    textAlign: TextAlign.center,
+                  ),
+                  const SizedBox(height: 6),
+                  Text(
+                    'Sign in to continue',
+                    textAlign: TextAlign.center,
+                    style: AppTextStyles.detail.copyWith(color: AppColors.grey),
+                  ),
+                  const SizedBox(height: 36),
+                  AppUnderlineField(
+                    controller: _email,
+                    hint: 'Enter your email',
+                    prefixIcon: Icons.mail_outline,
+                    keyboardType: TextInputType.emailAddress,
+                    textInputAction: TextInputAction.next,
+                    validator: Validators.email,
+                  ),
+                  AppSpacing.gapLg,
+                  AppUnderlineField(
+                    controller: _password,
+                    hint: 'Enter your password',
+                    prefixIcon: Icons.lock,
+                    isPassword: true,
+                    textInputAction: TextInputAction.done,
+                    validator: Validators.password,
+                    onSubmitted: (_) => _submit(),
+                  ),
+                  AppSpacing.gapMd,
+                  AppCheckboxRow(
+                    label: 'Remember Me',
+                    value: vm.rememberMe,
+                    onChanged: vm.toggleRememberMe,
+                  ),
+                  AppSpacing.gapMd,
+                  AppButton(
+                    label: 'Log In',
+                    onPressed: _submit,
+                    isLoading: vm.isLoading,
+                  ),
+                  AppSpacing.gapSm,
+                  AppTextLink(
+                    label: 'Forgot password?',
+                    onTap: () => ForgotPasswordDialog.show(
+                      context,
+                      initialEmail: _email.text,
+                    ),
+                  ),
+                  AppSpacing.gapLg,
+                  const Center(
+                    child: AppAssetIcon(
+                      path: AssetPaths.loginIllustration,
+                      size: 220,
+                    ),
+                  ),
+                ],
+              ),
             ),
           ),
         ),

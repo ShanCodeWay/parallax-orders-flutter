@@ -45,7 +45,7 @@ static const buttonGradient = LinearGradient(
 
   // Text / neutral
   static const grey = Color(0xFF6C6868);
-  static const border = grey; // TODO: confirm input border color in Figma
+  static const border = grey; // input border color
 
   // Gradient (splash / login background)
   static const primaryGradient = LinearGradient(
