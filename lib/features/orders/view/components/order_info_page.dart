@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import '../../../../core/theme/app_colors.dart';
 import '../../../../core/theme/app_spacing.dart';
 import '../../../../core/theme/app_text_styles.dart';
 import '../../../../shared/components/info_block.dart';
@@ -9,10 +10,16 @@ import 'order_summary_tile.dart';
 
 /// "View Order Details" page: summary, merchant and customer on a timeline.
 class OrderInfoPage extends StatelessWidget {
-  const OrderInfoPage({super.key, required this.details, required this.onMore});
+  const OrderInfoPage({
+    super.key,
+    required this.details,
+    required this.onMore,
+    required this.onTrack,
+  });
 
   final OrderDetailsModel details;
   final VoidCallback onMore;
+  final VoidCallback onTrack;
 
   @override
   Widget build(BuildContext context) => Column(
@@ -51,6 +58,14 @@ class OrderInfoPage extends StatelessWidget {
                   ),
                 ),
               ],
+            ),
+          ),
+          TextButton.icon(
+            onPressed: onTrack,
+            icon: const Icon(Icons.route, color: AppColors.primary),
+            label: Text(
+              'Track order',
+              style: AppTextStyles.label.copyWith(color: AppColors.primary),
             ),
           ),
           ScrollHintButton(onTap: onMore),

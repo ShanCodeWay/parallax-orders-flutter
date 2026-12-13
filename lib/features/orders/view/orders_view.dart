@@ -1,15 +1,17 @@
 import 'package:flutter/material.dart';
 import 'package:provider/provider.dart';
+import '../../../core/constants/asset_paths.dart';
 import '../../../core/router/app_router.dart';
-import '../../../core/theme/app_colors.dart';
 import '../../../core/theme/app_spacing.dart';
 import '../../../core/theme/app_text_styles.dart';
 import '../../../core/utils/load_state.dart';
+import '../../../shared/components/app_asset_icon.dart';
 import '../../../shared/components/app_loader.dart';
 import '../../../shared/components/app_scaffold.dart';
 import '../../../shared/components/back_title_row.dart';
 import '../../../shared/components/error_view.dart';
 import '../../../shared/components/order_card.dart';
+import '../../tracking/view/tracking_view.dart';
 import '../viewmodel/order_details_viewmodel.dart';
 import '../viewmodel/orders_viewmodel.dart';
 import 'order_details_view.dart';
@@ -20,12 +22,27 @@ class OrdersView extends StatelessWidget {
   final String title;
 
   Future<void> _download(BuildContext context, OrdersViewModel vm) async {
-    final path = await vm.downloadExcel();
-    if (!context.mounted) return;
-    ScaffoldMessenger.of(context).showSnackBar(SnackBar(
-      content: Text(path == null
-          ? 'Download failed. Please try again.'
-          : 'Excel file saved: $path'),
+    final messenger = ScaffoldMessenger.of(context);
+    final result = await vm.downloadExcel();
+
+    if (result == null) {
+      messenger.showSnackBar(SnackBar(
+        content: Text(vm.exportError ?? 'Download failed. Please try again.'),
+      ));
+      return;
+    }
+
+    messenger.showSnackBar(SnackBar(
+      duration: const Duration(seconds: 8),
+      content: Text(
+        result.uploaded
+            ? 'Excel file saved and backed up. Find it under Exported Files in the menu.'
+            : 'Excel file saved. ${result.uploadNote ?? ''}'.trim(),
+      ),
+      action: SnackBarAction(
+        label: 'SHARE',
+        onPressed: () => vm.shareExport(result),
+      ),
     ));
   }
 
@@ -51,7 +68,7 @@ class OrdersView extends StatelessWidget {
                       child: CircularProgressIndicator(strokeWidth: 2),
                     )
                   : IconButton(
-                      icon: const Icon(Icons.download_outlined, color: AppColors.grey),
+                      icon: AppAssetIcon(path: AssetPaths.download, size: 24),
                       onPressed: vm.orders.isEmpty ? null : () => _download(context, vm),
                     ),
             ),
@@ -84,17 +101,27 @@ class _Body extends StatelessWidget {
               padding: const EdgeInsets.only(top: AppSpacing.sm, bottom: AppSpacing.lg),
               itemCount: vm.orders.length,
               separatorBuilder: (_, __) => const SizedBox(height: AppSpacing.sm),
-              itemBuilder: (context, i) => OrderCard(
-                order: vm.orders[i],
-                onTap: () => OrderDetailsView.show(context, vm.orders[i]),
-                onAction: (action) => OrderDetailsView.show(
-                  context,
-                  vm.orders[i],
-                  initialTab: action == OrderAction.addRemark
-                      ? OrderDetailsViewModel.remarksTab
-                      : null,
-                ),
-              ),
+              itemBuilder: (context, i) {
+                final order = vm.orders[i];
+                return OrderCard(
+                  order: order,
+                  onTap: () => OrderDetailsView.show(context, order),
+                  onAction: (action) {
+                    switch (action) {
+                      case OrderAction.viewDetails:
+                        OrderDetailsView.show(context, order);
+                      case OrderAction.addRemark:
+                        OrderDetailsView.show(
+                          context,
+                          order,
+                          initialTab: OrderDetailsViewModel.remarksTab,
+                        );
+                      case OrderAction.track:
+                        TrackingView.open(context, order.orderNumber);
+                    }
+                  },
+                );
+              },
             ),
           ),
       };

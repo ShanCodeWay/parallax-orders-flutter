@@ -11,10 +11,13 @@ import '../../../shared/components/app_scaffold.dart';
 import '../../../shared/components/error_view.dart';
 import '../../../shared/components/stat_summary_card.dart';
 import '../model/order_status_count.dart';
+import '../repository/export_repository.dart';
 import '../repository/orders_repository.dart';
 import '../viewmodel/my_orders_viewmodel.dart';
 import '../viewmodel/orders_viewmodel.dart';
 import 'orders_view.dart';
+import '../repository/export_repository.dart';
+
 
 class MyOrdersView extends StatelessWidget {
   const MyOrdersView({super.key});
@@ -32,9 +35,10 @@ class MyOrdersView extends StatelessWidget {
     Navigator.of(context).push(
       MaterialPageRoute(
         builder: (_) => ChangeNotifierProvider(
-          create: (_) => OrdersViewModel(
+                   create: (_) => OrdersViewModel(
             OrdersRepository(),
             ExcelService(),
+            ExportRepository(),
             status: item.filterStatus,
           )..load(),
           child: OrdersView(title: item.label),

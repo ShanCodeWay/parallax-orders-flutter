@@ -6,7 +6,7 @@ import '../../features/orders/model/order_model.dart';
 import 'app_card.dart';
 import 'status_chip.dart';
 
-enum OrderAction { viewDetails, addRemark }
+enum OrderAction { viewDetails, addRemark, track }
 
 /// One row in the orders list: order number, status chip, 3-dot menu.
 class OrderCard extends StatelessWidget {
@@ -32,6 +32,7 @@ class OrderCard extends StatelessWidget {
                 itemBuilder: (_) => const [
                   PopupMenuItem(value: OrderAction.viewDetails, child: Text('View details')),
                   PopupMenuItem(value: OrderAction.addRemark, child: Text('Add remark')),
+                  PopupMenuItem(value: OrderAction.track, child: Text('Track order')),
                 ],
               ),
             ],

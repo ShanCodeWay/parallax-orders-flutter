@@ -8,6 +8,7 @@ import '../../../shared/components/app_loader.dart';
 import '../../../shared/components/error_view.dart';
 import '../../../shared/components/scroll_hint_button.dart';
 import '../../../shared/components/underline_tabs.dart';
+import '../../tracking/view/tracking_view.dart';
 import '../model/order_model.dart';
 import '../repository/orders_repository.dart';
 import '../viewmodel/order_details_viewmodel.dart';
@@ -35,6 +36,13 @@ class OrderDetailsView extends StatelessWidget {
         ),
       );
 
+  /// Closes the dialog and opens the live tracking map for the order.
+  void _track(BuildContext context, String orderNumber) {
+    final navigator = Navigator.of(context);
+    navigator.pop();
+    navigator.push(TrackingView.route(orderNumber));
+  }
+
   @override
   Widget build(BuildContext context) {
     final vm = context.watch<OrderDetailsViewModel>();
@@ -52,7 +60,11 @@ class OrderDetailsView extends StatelessWidget {
             ),
           LoadState.success => vm.showTabs
               ? _TabsPage(vm: vm)
-              : OrderInfoPage(details: vm.details!, onMore: vm.openTabs),
+              : OrderInfoPage(
+                  details: vm.details!,
+                  onMore: vm.openTabs,
+                  onTrack: () => _track(context, vm.orderNumber),
+                ),
         },
       ),
     );
