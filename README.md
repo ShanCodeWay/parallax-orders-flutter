@@ -71,7 +71,7 @@ Requirements: Flutter (version above) and an Android emulator or phone. Push not
 Google Play services (an emulator image named "Google APIs" or "Google Play").
 
 ```bash
-git clone https://github.com/YOUR-USERNAME/parallax_orders.git
+git clone https://github.com/ShanCodeWay/parallax-orders-flutter.git
 cd parallax_orders
 flutter pub get
 flutter run
