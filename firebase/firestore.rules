@@ -1,0 +1,56 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+
+    // Orders: any logged-in user can read. Status changes come only from
+    // the admin script (tools/seed), never from the app.
+    match /orders/{orderId} {
+      allow read: if request.auth != null;
+      allow write: if false;
+
+      match /remarks/{remarkId} {
+        allow read: if request.auth != null;
+        allow create: if request.auth != null
+                      && request.resource.data.remark is string
+                      && request.resource.data.remark.size() > 0
+                      && request.resource.data.remark.size() <= 500;
+        allow update, delete: if false;
+      }
+    }
+
+    // Excel backups: each user can create and read only their own files.
+    match /order_exports/{exportId} {
+      allow create: if request.auth != null
+                    && request.resource.data.userId == request.auth.uid
+                    && request.resource.data.sizeBytes <= 921600;
+      allow read: if request.auth != null
+                  && resource.data.userId == request.auth.uid;
+      allow update, delete: if false;
+    }
+
+    // A user's own profile. It holds the push tokens of their devices.
+    match /users/{userId} {
+      allow read, write: if request.auth != null && request.auth.uid == userId;
+    }
+
+    // Written by the Cloud Functions. A user can read their own notifications
+    // and the shared ones (userId is null), and can only mark them as read.
+    match /notifications/{notificationId} {
+      allow read: if request.auth != null
+                  && (resource.data.userId == null
+                      || resource.data.userId == request.auth.uid);
+
+      allow update: if request.auth != null
+                    && (
+                      (resource.data.userId == request.auth.uid
+                        && request.resource.data.diff(resource.data).affectedKeys().hasOnly(['isRead']))
+                      ||
+                      (resource.data.userId == null
+                        && request.resource.data.diff(resource.data).affectedKeys().hasOnly(['readBy'])
+                        && request.resource.data.readBy.hasAny([request.auth.uid]))
+                    );
+
+      allow create, delete: if false;
+    }
+  }
+}
